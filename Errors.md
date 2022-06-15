@@ -1,7 +1,7 @@
 Alle errors die zich kunnen voordoen.
 Elke error heeft een unieke code om het sneller te kunnen checken.
 
-Voorbeeld response:
+### Voorbeeld error
 ```json
 {
     "type": "error",
