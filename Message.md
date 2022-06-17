@@ -6,7 +6,7 @@ Elke message heeft een type, op die manier kan je checken wat je ermee moet doen
 | --- | --- |
 | [Error](#error) | Als er iets fout gaat? |
 | Message | Data die naar een specifieke client wordt gestuurd |
-| Broadcast | Data die naar elke connected client wordt gestuurd |
+| Identify | De client identificeren |
 
 ## Error
 Hieronder zie je alle errors die zich kunnen voordoen.
@@ -53,3 +53,13 @@ INFORMATIE OVER MESSAGE
 }
 ```
 
+## Identify
+Om messages naar elkaar te sturen heb je een ID nodig, daarvoor moet de client zichtzelf eerst identificeren.
+
+### Voorbeeld
+```json
+{
+    "type": "identify",
+    "id": "client id",
+}
+```
