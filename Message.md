@@ -44,7 +44,7 @@ INFORMATIE OVER MESSAGE
 }
 ```
 
-**Server → Ontvangende client**
+**Server → ontvangende client**
 ```json
 {
     "type": "message",
@@ -57,6 +57,15 @@ INFORMATIE OVER MESSAGE
 Om messages naar elkaar te sturen heb je een ID nodig, daarvoor moet de client zichtzelf eerst identificeren.
 
 ### Voorbeeld
+**Identificerende client → server**
+```json
+{
+    "type": "identify",
+    "id": "client id",
+}
+```
+
+**Server → identificerende client**
 ```json
 {
     "type": "identify",
